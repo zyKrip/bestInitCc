@@ -78,6 +78,10 @@ Skill 将引导你完成全部 8 个阶段，将项目转变为完整优化的 C
 - Anthropic 官方 Claude Code 文档
 - Affaan Mustafa 黑客松冠军仓库最佳实践
 
+## 联系方式
+
+QQ：36414921
+
 ## License
 
 MIT
